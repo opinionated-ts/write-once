@@ -69,23 +69,23 @@
     "prepack": "bun run build"
   },
   "dependencies": {
-    "@opinionated-ts/error-factory": "^1.0.1",
-    "@opinionated-ts/result": "^1.0.0",
+    "@opinionated-ts/error-factory": "^1.0.2",
+    "@opinionated-ts/result": "^1.0.1",
     "c12": "^3.3.3",
     "citty": "^0.2.2",
-    "ignore": "^7.0.12",
+    "ignore": "^7.0.18",
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
     "@opinionated-ts/config": "^1.9.2",
     "@semantic-release/exec": "^7.1.0",
-    "@types/bun": "^1.4.3",
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-istanbul": "5.0.5",
-    "skills": "^1.7.2",
-    "tsdown": "^0.23.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5",
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-istanbul": "5.1.2",
+    "skills": "^1.12.2",
+    "tsdown": "^0.23.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
     "zod": "^4.6.7"
   },
   "engines": {
